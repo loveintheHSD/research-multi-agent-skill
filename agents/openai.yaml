@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Multi-Agent"
+  short_description: "Plan, execute, and verify research"
+  default_prompt: "Use $research-multi-agent to plan this research task, delegate bounded execution, and verify the evidence."
